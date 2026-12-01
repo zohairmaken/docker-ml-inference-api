@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model artifacts (regenerate with: python train_model.py)
+model.pkl
+
+# Environments & editors
+.env
+.idea/
+.vscode/
+
